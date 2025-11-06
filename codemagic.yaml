@@ -32,6 +32,10 @@ workflows:
       - name: Install CocoaPods dependencies
         script: |
           cd ios && pod install
+      - name: Reset Metro cache
+        script: |
+          rm -rf $TMPDIR/metro-cache
+          rm -rf $TMPDIR/haste-map-*
       - name: Generate main.jsbundle
         script: |
           mkdir -p ios
