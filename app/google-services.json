@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "642442841161",
+    "project_id": "plinko-keeper",
+    "storage_bucket": "plinko-keeper.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:642442841161:android:40d6cb2a5383e9e1398398",
+        "android_client_info": {
+          "package_name": "com.ppllinkokkeeperrr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATKYnCPAaZ3HCJ3WuDpCQfyKYbibJ6v8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
