@@ -11,6 +11,7 @@ workflows:
         distribution_type: app_store
         bundle_identifier: com.bbaallloobserverrr
       vars:
+        NODE_OPTIONS: "--max-old-space-size=4096"
         APP_STORE_APPLE_ID: "oisejaima86@gmail.com"  
         APP_STORE_CONNECT_API_PRIVATE_KEY: "MIGTAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBHkwdwIBAQQgoaSwqSLqTyJAmGJCx8o87lE3wfFGJSF0ACuEMIOWLeSgCgYIKoZIzj0DAQehRANCAATALNH8Bnl+efNoft0p7g9NTb/iQOvdDiCZH/UbzFQW2hsB8sYCQTCBFPhiCdRVpANRNPkVb3NB246j7514IFI5"
         APP_STORE_CONNECT_API_KEY_ID: "889T6P25H3"

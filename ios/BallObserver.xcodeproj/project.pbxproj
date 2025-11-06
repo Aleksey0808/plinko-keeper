@@ -8,26 +8,26 @@
 
 /* Begin PBXBuildFile section */
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
-		34CFFC261F1F4E063CBC1BD8 /* ExpoModulesProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 098A2410BBD1566031752DD7 /* ExpoModulesProvider.swift */; };
-		38DB114D9EB51E4DEC63DDF4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 836323C2ECF79AF59AF1D549 /* PrivacyInfo.xcprivacy */; };
 		3E461D99554A48A4959DE609 /* SplashScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AA286B85B6C04FC6940260E9 /* SplashScreen.storyboard */; };
-		687350C331BC0EE8E83FF496 /* Pods_BallObserver.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EE7C107DF339C53A0D7AC2B3 /* Pods_BallObserver.framework */; };
+		50B66F169D2BA019A48AA0A6 /* ExpoModulesProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9303CE0AFDA17D7A6AE1103B /* ExpoModulesProvider.swift */; };
+		93760E4DF1A5A2AD23C86888 /* Pods_BallObserver.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7E5BF7CD02B5244E91068CE8 /* Pods_BallObserver.framework */; };
 		BB2F792D24A3F905000567C9 /* Expo.plist in Resources */ = {isa = PBXBuildFile; fileRef = BB2F792C24A3F905000567C9 /* Expo.plist */; };
+		BF20B88CAD04DB45C3E6E054 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 5A41BF54207CCC77496BDD77 /* PrivacyInfo.xcprivacy */; };
 		F11748422D0307B40044C1D9 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11748412D0307B40044C1D9 /* AppDelegate.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		098A2410BBD1566031752DD7 /* ExpoModulesProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExpoModulesProvider.swift; path = "Pods/Target Support Files/Pods-BallObserver/ExpoModulesProvider.swift"; sourceTree = "<group>"; };
-		0AFF3C9790EDC9B8493D4E39 /* Pods-BallObserver.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BallObserver.debug.xcconfig"; path = "Target Support Files/Pods-BallObserver/Pods-BallObserver.debug.xcconfig"; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* BallObserver.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BallObserver.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = BallObserver/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = BallObserver/Info.plist; sourceTree = "<group>"; };
-		1E435CC65BFD4B1D0D8B12EE /* Pods-BallObserver.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BallObserver.release.xcconfig"; path = "Target Support Files/Pods-BallObserver/Pods-BallObserver.release.xcconfig"; sourceTree = "<group>"; };
-		836323C2ECF79AF59AF1D549 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = BallObserver/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		3D5636EB8515EF47EB1AE655 /* Pods-BallObserver.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BallObserver.release.xcconfig"; path = "Target Support Files/Pods-BallObserver/Pods-BallObserver.release.xcconfig"; sourceTree = "<group>"; };
+		5A41BF54207CCC77496BDD77 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = BallObserver/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		7E5BF7CD02B5244E91068CE8 /* Pods_BallObserver.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BallObserver.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9303CE0AFDA17D7A6AE1103B /* ExpoModulesProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExpoModulesProvider.swift; path = "Pods/Target Support Files/Pods-BallObserver/ExpoModulesProvider.swift"; sourceTree = "<group>"; };
 		AA286B85B6C04FC6940260E9 /* SplashScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = SplashScreen.storyboard; path = BallObserver/SplashScreen.storyboard; sourceTree = "<group>"; };
 		BB2F792C24A3F905000567C9 /* Expo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Expo.plist; sourceTree = "<group>"; };
+		D6031B691396E95AA0173D24 /* Pods-BallObserver.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BallObserver.debug.xcconfig"; path = "Target Support Files/Pods-BallObserver/Pods-BallObserver.debug.xcconfig"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
-		EE7C107DF339C53A0D7AC2B3 /* Pods_BallObserver.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BallObserver.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		F11748412D0307B40044C1D9 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = BallObserver/AppDelegate.swift; sourceTree = "<group>"; };
 		F11748442D0722820044C1D9 /* BallObserver-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "BallObserver-Bridging-Header.h"; path = "BallObserver/BallObserver-Bridging-Header.h"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -37,7 +37,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				687350C331BC0EE8E83FF496 /* Pods_BallObserver.framework in Frameworks */,
+				93760E4DF1A5A2AD23C86888 /* Pods_BallObserver.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -53,7 +53,15 @@
 				13B07FB51A68108700A75B9A /* Images.xcassets */,
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				AA286B85B6C04FC6940260E9 /* SplashScreen.storyboard */,
-				836323C2ECF79AF59AF1D549 /* PrivacyInfo.xcprivacy */,
+				5A41BF54207CCC77496BDD77 /* PrivacyInfo.xcprivacy */,
+			);
+			name = BallObserver;
+			sourceTree = "<group>";
+		};
+		266A9D958537F8BDD877442B /* BallObserver */ = {
+			isa = PBXGroup;
+			children = (
+				9303CE0AFDA17D7A6AE1103B /* ExpoModulesProvider.swift */,
 			);
 			name = BallObserver;
 			sourceTree = "<group>";
@@ -62,25 +70,19 @@
 			isa = PBXGroup;
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
-				EE7C107DF339C53A0D7AC2B3 /* Pods_BallObserver.framework */,
+				7E5BF7CD02B5244E91068CE8 /* Pods_BallObserver.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		348E394B4BD0AECD1D7B60D0 /* ExpoModulesProviders */ = {
+		78B4B5C4ECCEC4631573C8D6 /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				6506ED8AA6E7DE56844CB773 /* BallObserver */,
+				D6031B691396E95AA0173D24 /* Pods-BallObserver.debug.xcconfig */,
+				3D5636EB8515EF47EB1AE655 /* Pods-BallObserver.release.xcconfig */,
 			);
-			name = ExpoModulesProviders;
-			sourceTree = "<group>";
-		};
-		6506ED8AA6E7DE56844CB773 /* BallObserver */ = {
-			isa = PBXGroup;
-			children = (
-				098A2410BBD1566031752DD7 /* ExpoModulesProvider.swift */,
-			);
-			name = BallObserver;
+			name = Pods;
+			path = Pods;
 			sourceTree = "<group>";
 		};
 		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
@@ -97,8 +99,8 @@
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
-				8AF7ACAB694D5BC409A1319B /* Pods */,
-				348E394B4BD0AECD1D7B60D0 /* ExpoModulesProviders */,
+				78B4B5C4ECCEC4631573C8D6 /* Pods */,
+				EFA9B30B321F8FF47B269ED6 /* ExpoModulesProviders */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -113,16 +115,6 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		8AF7ACAB694D5BC409A1319B /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				0AFF3C9790EDC9B8493D4E39 /* Pods-BallObserver.debug.xcconfig */,
-				1E435CC65BFD4B1D0D8B12EE /* Pods-BallObserver.release.xcconfig */,
-			);
-			name = Pods;
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		BB2F792B24A3F905000567C9 /* Supporting */ = {
 			isa = PBXGroup;
 			children = (
@@ -130,6 +122,14 @@
 			);
 			name = Supporting;
 			path = BallObserver/Supporting;
+			sourceTree = "<group>";
+		};
+		EFA9B30B321F8FF47B269ED6 /* ExpoModulesProviders */ = {
+			isa = PBXGroup;
+			children = (
+				266A9D958537F8BDD877442B /* BallObserver */,
+			);
+			name = ExpoModulesProviders;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -140,13 +140,13 @@
 			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "BallObserver" */;
 			buildPhases = (
 				08A4A3CD28434E44B6B9DE2E /* [CP] Check Pods Manifest.lock */,
-				6D126B25AC91E02EDBC712E2 /* [Expo] Configure project */,
+				17780D4E1794BCB2DFB01BA8 /* [Expo] Configure project */,
 				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
 				800E24972A6A228C8D4807E9 /* [CP] Copy Pods Resources */,
-				70390111A28BC037B46C07D8 /* [CP] Embed Pods Frameworks */,
+				E0F754E32901BCCAA95D35AE /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -196,7 +196,7 @@
 				BB2F792D24A3F905000567C9 /* Expo.plist in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				3E461D99554A48A4959DE609 /* SplashScreen.storyboard in Resources */,
-				38DB114D9EB51E4DEC63DDF4 /* PrivacyInfo.xcprivacy in Resources */,
+				BF20B88CAD04DB45C3E6E054 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -242,7 +242,7 @@
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
-		6D126B25AC91E02EDBC712E2 /* [Expo] Configure project */ = {
+		17780D4E1794BCB2DFB01BA8 /* [Expo] Configure project */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
 			buildActionMask = 2147483647;
@@ -265,28 +265,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "# This script configures Expo modules and generates the modules provider file.\nbash -l -c \"./Pods/Target\\ Support\\ Files/Pods-BallObserver/expo-configure-project.sh\"\n";
-		};
-		70390111A28BC037B46C07D8 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-BallObserver/Pods-BallObserver-frameworks.sh",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/React-Core-prebuilt/React.framework/React",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/ReactNativeDependencies/ReactNativeDependencies.framework/ReactNativeDependencies",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/hermes-engine/Pre-built/hermes.framework/hermes",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/React.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/ReactNativeDependencies.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/hermes.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-BallObserver/Pods-BallObserver-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
 		};
 		800E24972A6A228C8D4807E9 /* [CP] Copy Pods Resources */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -361,6 +339,28 @@
 			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-BallObserver/Pods-BallObserver-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
+		E0F754E32901BCCAA95D35AE /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-BallObserver/Pods-BallObserver-frameworks.sh",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/React-Core-prebuilt/React.framework/React",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/ReactNativeDependencies/ReactNativeDependencies.framework/ReactNativeDependencies",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/hermes-engine/Pre-built/hermes.framework/hermes",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/React.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/ReactNativeDependencies.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/hermes.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-BallObserver/Pods-BallObserver-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -369,7 +369,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				F11748422D0307B40044C1D9 /* AppDelegate.swift in Sources */,
-				34CFFC261F1F4E063CBC1BD8 /* ExpoModulesProvider.swift in Sources */,
+				50B66F169D2BA019A48AA0A6 /* ExpoModulesProvider.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -378,7 +378,7 @@
 /* Begin XCBuildConfiguration section */
 		13B07F941A680F5B00A75B9A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 0AFF3C9790EDC9B8493D4E39 /* Pods-BallObserver.debug.xcconfig */;
+			baseConfigurationReference = D6031B691396E95AA0173D24 /* Pods-BallObserver.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
@@ -414,7 +414,7 @@
 		};
 		13B07F951A680F5B00A75B9A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 1E435CC65BFD4B1D0D8B12EE /* Pods-BallObserver.release.xcconfig */;
+			baseConfigurationReference = 3D5636EB8515EF47EB1AE655 /* Pods-BallObserver.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
