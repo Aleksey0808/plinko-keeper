@@ -25,14 +25,14 @@ workflows:
       # - name: Run Expo Prebuild
       #   script: |
       #     npx expo prebuild --platform ios
-      # - name: Copy entitlements files
-      #   script: |
-      #     echo "Copying entitlements files..."
-      #     cp BallObserver.entitlements ios/BallObserver/BallObserver.entitlements
-      #     cp OneSignalNotificationServiceExtension.entitlements ios/OneSignalNotificationServiceExtension/OneSignalNotificationServiceExtension.entitlements
-      #     echo "Copied entitlements files:"
-      #     ls -l ios/BallObserver/BallObserver.entitlements
-      #     ls -l ios/OneSignalNotificationServiceExtension/OneSignalNotificationServiceExtension.entitlements
+      - name: Copy entitlements files
+        script: |
+          echo "Copying entitlements files..."
+          cp BallObserver.entitlements ios/BallObserver/BallObserver.entitlements
+          cp OneSignalNotificationServiceExtension.entitlements ios/OneSignalNotificationServiceExtension/OneSignalNotificationServiceExtension.entitlements
+          echo "Copied entitlements files:"
+          ls -l ios/BallObserver/BallObserver.entitlements
+          ls -l ios/OneSignalNotificationServiceExtension/OneSignalNotificationServiceExtension.entitlements
       - name: Set Info.plist values
         script: |
           PLIST=$CM_BUILD_DIR/$XCODE_SCHEME/Info.plist

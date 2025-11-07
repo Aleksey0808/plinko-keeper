@@ -1,10 +1,13 @@
 {
   "expo": {
-    "name": "Ball Observer", 
+    "name": "Ball Observer",
     "slug": "plinkokeeper",
     "scheme": "plinkokeeper",
     "version": "1.0.0",
     "orientation": "default",
+    "permissions": [
+      "NOTIFICATIONS"
+    ],
     "icon": "./assets/logoIos.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
@@ -40,7 +43,7 @@
           }
         ]
       },
-      "bundleIdentifier": "com.bbaallloobserverrr", 
+      "bundleIdentifier": "com.bbaallloobserverrr",
       "associatedDomains": [
         "plinkokeeper.onelink.me"
       ]
@@ -93,6 +96,12 @@
             "enableMinifyInReleaseBuilds": true
           }
         }
+      ],
+      [
+        "onesignal-expo-plugin",
+        {
+          "mode": "production"
+        }
       ]
     ],
     "extra": {
@@ -101,7 +110,17 @@
         "build": {
           "experimental": {
             "ios": {
-            
+              "appExtensions": [
+                {
+                  "targetName": "OneSignalNotificationServiceExtension",
+                  "bundleIdentifier": "com.bbaallloobserverrr.OneSignalNotificationServiceExtension",
+                  "entitlements": {
+                    "com.apple.security.application-groups": [
+                      "group.com.bbaallloobserverrr.onesignal"
+                    ]
+                  }
+                }
+              ]
             }
           }
         }
