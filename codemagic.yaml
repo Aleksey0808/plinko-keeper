@@ -32,15 +32,18 @@ workflows:
       - name: Install CocoaPods dependencies
         script: |
           cd ios && pod install
-      - name: Generate main.jsbundle
+      - name: Export Expo build
         script: |
-          mkdir -p ios
-          npx react-native bundle \
-            --entry-file index.js \
-            --platform ios \
-            --dev false \
-            --bundle-output ios/main.jsbundle \
-            --assets-dest ios
+          npx expo export --platform ios --output-dir dist
+      # - name: Generate main.jsbundle
+      #   script: |
+      #     mkdir -p ios
+      #     npx react-native bundle \
+      #       --entry-file index.js \
+      #       --platform ios \
+      #       --dev false \
+      #       --bundle-output ios/main.jsbundle \
+      #       --assets-dest ios
       - name: Obfuscate main.jsbundle
         script: |
           if [ -f ios/main.jsbundle ]; then
