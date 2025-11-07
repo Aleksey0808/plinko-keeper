@@ -26,7 +26,6 @@
         "UIBackgroundModes": [
           "remote-notification"
         ],
-        "NSUserTrackingUsageDescription": "This identifier will be used to deliver personalized notifications.",
         "UIUserNotificationSettings": true,
         "SKAdNetworkItems": [
           {

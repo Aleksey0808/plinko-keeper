@@ -7,14 +7,14 @@ const inputCode = fs.readFileSync(bundlePath, 'utf8');
 
 const obfuscationResult = JavaScriptObfuscator.obfuscate(inputCode, {
   compact: true,
-  controlFlowFlattening: true,
-  deadCodeInjection: true,
+  controlFlowFlattening: false,
+  deadCodeInjection: false,
   debugProtection: false,
   disableConsoleOutput: true,
   identifierNamesGenerator: 'hexadecimal',
   renameGlobals: false,
   stringArray: true,
-  stringArrayThreshold: 0.75,
+  stringArrayThreshold: 0.5,
 });
 
 fs.writeFileSync(bundlePath, obfuscationResult.getObfuscatedCode(), 'utf8');
